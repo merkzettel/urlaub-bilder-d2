@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f8f9fa;
+            color: #2c3e50;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .gallery-header h1 {
+            font-size: 2.2em;
+            color: #1a252f;
+            margin-bottom: 10px;
+        }
+
+        .gallery-header p {
+            color: #16a085;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            font-size: 0.9em;
+            margin: 0;
+        }
+
+        .divider {
+            width: 60px;
+            height: 3px;
+            background-color: #16a085;
+            margin: 15px auto 0 auto;
+        }
+
+        /* Responsives Grid-Layout */
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+        }
+
+        .gallery-item {
+            background: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .caption {
+            padding: 15px;
+            font-size: 0.95em;
+            color: #555;
+            border-top: 1px solid #eee;
+            background: #fff;
+        }
+
+.gallery-item a {
+    display: block;
+    overflow: hidden;
+}
+.gallery-item img {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.gallery-item img:hover {
+    transform: scale(1.03); /* Leichter Zoom-Effekt */
+    opacity: 0.9;          /* Leichtes Aufhellen */
+}
+
+
+    </style>
+
+
+</head>
+<body>
+
+
+<!-- Haupt-Header der Deutschland-Unterseite (Teil 2: Mit zusätzlichem Laubwald im Mischwald-Stil) -->
+<header style="background: linear-gradient(rgba(13, 27, 42, 0.5), rgba(15, 23, 42, 0.85)), url('DEIN_HINTERGRUNDBILD.jpg') center/cover no-repeat; padding: 120px 20px 140px 20px; text-align: center; color: white; position: relative; overflow: hidden;">
+    
+    <!-- Dekorative Himmelselemente -->
+    <div class="sky-elements" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1;">
+        <!-- Kleine, hohe Sonne -->
+        <div class="sun" style="position: absolute; top: 12%; left: 12%; width: 35px; height: 35px; background: #fffde7; border-radius: 50%; box-shadow: 0 0 25px 10px rgba(255, 253, 231, 0.3); opacity: 0.75;"></div>
+        
+        <!-- Wolkenlandschaft -->
+        <svg style="position: absolute; top: 10%; right: 5%; width: 110px; fill: rgba(255, 255, 255, 0.22);" viewBox="0 0 100 100"><path d="M20,60 C20,50 30,45 40,45 C45,35 60,35 65,45 C75,45 80,50 80,60 C80,70 20,70 20,60 Z"/></svg>
+        <svg style="position: absolute; top: 22%; right: 18%; width: 150px; fill: rgba(255, 255, 255, 0.15);" viewBox="0 0 100 100"><path d="M10,65 C10,53 22,48 33,48 C38,36 57,36 63,48 C75,48 85,53 85,65 C85,77 10,77 10,65 Z"/></svg>
+        <svg style="position: absolute; top: 15%; left: 28%; width: 130px; fill: rgba(255, 255, 255, 0.18);" viewBox="0 0 100 100"><path d="M15,60 C15,48 26,43 37,43 C42,32 60,32 66,43 C78,43 88,48 88,60 C88,72 15,72 15,60 Z"/></svg>
+    </div>
+    
+    <div class="header-content" style="position: relative; z-index: 10; max-width: 900px; margin: 0 auto;">
+        <h1 style="font-size: 2.8em; margin: 0 0 15px 0; font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: bold; text-shadow: 2px 2px 5px rgba(0,0,0,0.7); line-height: 1.2;">
+            Auf Reisen – Zwischen majestätischen Welterbestätten und den wilden Pfaden des Schwarzwaldes.
+        </h1>
+        <p style="font-size: 1.25em; margin: 0 auto; line-height: 1.6; text-shadow: 1px 1px 3px rgba(0,0,0,0.6); font-family: Arial, sans-serif; opacity: 0.95; max-width: 800px;">
+            Eine Entdeckungsreise durch den Südwesten: Von den monumentalen Domen und Klöstern am Oberrhein über die schroffen Buntsandsteine der Pfalz bis tief hinein in die mystischen Wälder und tosenden Wasserfälle des Schwarzwaldes.<br>(Teil 2)
+        </p>
+    </div>
+
+    <!-- Kultur- & Berg-Silhouette mit Mischwald (Tannen & Laubbäume kombiniert) -->
+    <svg class="landscape-silhouette" viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://w3.org" style="position: absolute; bottom: 0; left: 0; width: 100%; height: 120px; margin: 0; z-index: 5;">
+        <!-- Hintere Bergkette -->
+        <path d="M0,75 L150,55 L280,80 L420,45 L590,85 L720,50 L880,75 L1050,45 L1220,70 L1360,50 L1440,65 L1440,120 L0,120 Z" fill="#15261f" opacity="0.5"/>
+        
+        <!-- Mittlere Ebene: Kulturstätten und Mischwald -->
+        <g fill="#0e1d17" opacity="0.85">
+            <!-- Historisches Stadttor ganz links -->
+            <path d="M150,85 L150,40 L165,25 L180,40 L180,85 Z M160,85 L160,60 C160,55 170,55 170,60 L170,85 Z" />
+            
+            <!-- Tannen links -->
+            <polygon points="40,85 33,72 36,72 30,58 34,58 26,42 18,58 22,58 16,72 19,72 12,85" />
+            <polygon points="65,85 60,75 63,75 57,62 61,62 55,48 49,62 53,62 47,75 50,75 45,85" />
+            
+            <!-- NEU: Laubbaumgruppe in der Mitte links (Eiche/Buche Silhouette) -->
+            <path d="M235,85 L235,65 Q220,50 230,40 Q245,30 255,42 Q270,35 270,50 Q265,65 257,65 L257,85 Z" />
+            <path d="M285,85 L285,68 Q275,55 282,46 Q295,35 305,45 Q315,40 315,55 Q310,68 303,68 L303,85 Z" />
+
+            <!-- Mischwald Mitte (Tannen abgewechselt mit runden Baumkronen) -->
+            <polygon points="530,85 523,72 526,72 520,60 524,60 518,48 512,60 516,60 510,72 513,72 505,85" />
+            <!-- Runder Laubbaum Mitte -->
+            <path d="M555,85 L555,62 Q540,50 552,40 Q570,30 578,45 Q590,52 582,65 L572,62 L572,85 Z" />
+            <polygon points="620,80 614,67 617,67 601,55 604,55 598,43 592,43 595,43 589,55 592,55 585,80" />
+            
+            <!-- Burgzinnen auf Hügel rechts -->
+            <path d="M880,75 L880,50 L895,50 L895,55 L905,55 L905,50 L915,50 L915,55 L925,55 L925,45 L935,30 L940,30 L940,20 L942,20 L942,15 L943,20 L945,20 L945,30 L950,30 L960,45 L960,75 Z" />
+
+            <!-- Romanischer Dom weit rechts -->
+            <path d="M1080,70 L1080,40 L1095,40 L1095,25 L1100,25 L1100,15 L1102,15 L1102,10 L1103,15 L1105,15 L1105,25 L1110,25 L1110,40 L1125,40 L1125,70 Z" />
+            <rect x="1085" y="43" width="6" height="12" />
+            <rect x="1114" y="43" width="6" height="12" />
+        </g>
+
+        <!-- Vorderste Ebene: Dichte Silhouette & Corsa C -->
+        <g fill="#07100c">
+            <!-- Vordere Tannen links -->
+            <polygon points="120,120 112,100 116,100 108,80 113,80 105,60 97,80 102,80 94,100 98,100 90,120" />
+            
+            <!-- NEU: Großer, markanter Laubbaum im Vordergrund links -->
+            <path d="M205,120 L205,90 Q185,75 195,55 Q215,35 235,55 Q255,45 250,70 Q240,90 225,90 L225,120 Z" />
+            
+            <polygon points="310,120 303,105 306,105 300,90 304,90 298,72 292,90 296,90 290,105 293,105 285,120" />
+            
+            <!-- DAS AUTO (Mit gut sichtbaren, hellen Geschwindigkeitsstrichen am Heck) -->
+            <g transform="translate(380, 51) scale(0.65)">
+                <!-- Geschwindigkeitsstriche (Jetzt in kontrastreichem Creme-Weiß für beste Sichtbarkeit) -->
+                <line x1="98" y1="16" x2="115" y2="16" stroke="#fffde7" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+                <line x1="94" y1="23" x2="108" y2="23" stroke="#fffde7" stroke-width="2" stroke-linecap="round" opacity="0.75" />
+                <line x1="96" y1="30" x2="112" y2="30" stroke="#fffde7" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+
+                <!-- Corsa C Body -->
+                <path d="M 5,30 Q 6,24 16,21 Q 25,17 42,6 Q 62,3 74,6 Q 84,10 88,18 L 92,30 L 92,35 L 86,37 L 8,37 Q 5,35 5,30 Z" fill="#07100c" />
+                <!-- Vorderrad -->
+                <circle cx="25" cy="37" r="7" fill="#07100c" stroke="#15261f" stroke-width="1.5"/>
+                <!-- Hinterrad -->
+                <circle cx="74" cy="37" r="7" fill="#07100c" stroke="#15261f" stroke-width="1.5"/>
+            </g>
+
+            <!-- NEU: Busch/kleiner Laubbaum rechts neben dem Auto -->
+            <path d="M470,120 Q460,100 475,90 Q495,80 510,98 Q515,110 505,120 Z" />
+
+            <!-- Vordere Tannen rechts -->
+            <polygon points="1220,120 1213,102 1216,102 1210,85 1214,85 1208,68 1202,85 1206,85 1200,102 1203,102 1155,120" />
+            <polygon points="1350,120 1342,98 1346,98 1338,78 1343,78 1335,55 1327,78 1332,78 1324,98 1328,98 1320,120" />
+        </g>
+    </svg>
+</header>
+
+<main>
+
+<!-- Section: Burgruine Windeck -->
+<section class="windeck-section" 
+         data-keywords="burgruine windeck, windeck, weinheim, burg, unesco, geschichte, bergfried, burgschänke, fackelzug, rheinebene, baden-württemberg, reisefotografie" 
+         style="padding: 60px 20px; max-width: 1200px; margin: 0 auto; font-family: Arial, sans-serif; color: #2c3e50;">
+<div class="gallery-container">
+    <div class="gallery-header">
+        <p>Historische Festungen</p>
+        <h1>Die Burgruine Windeck über Weinheim</h1>
+        <div class="divider"></div>
+    </div>
+
+    <div class="image-grid">
+        <!-- Übergeordnetes Erklärungsfeld Windeck (erstreckt sich über alle 3 Spalten) -->
+        <div class="gallery-item" style="grid-column: 1 / -1; background-color: #ffffff; border-left: 4px solid #2c3e50; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 20px;">
+            <div style="padding: 25px; box-sizing: border-box;">
+                <h3 style="margin: 0 0 10px 0; font-size: 1.25em; color: #2c3e50; font-weight: 700;">Geschichte & Tradition: Die Burgruine Windeck</h3>
+                <p style="margin: 0; font-size: 1em; line-height: 1.6; color: #4a5568;">
+                    Hoch über den Dächern von Weinheim thront die im 12. Jahrhundert zum Schutz des Klosters Lorsch errichtete <strong>Burg Windeck</strong>. Heute befindet sich die majestätische Ruine im Besitz der Stadt Weinheim und zieht Besucher mit ihrem begehbaren Bergfried und spektakulären Ausblicken über die Rheinebene an. Der historische Innenhof, in dem die gemütliche Burgschänke für Feierlichkeiten regelmäßig ein großes Eventzelt errichtet.
+                </p>
+            </div>
+        </div>
+
+        <!-- REIHE 1: Der Aufstieg & Erste Details -->
+        <!-- Bild 1 -->
+        <div class="gallery-item">
+            <a href="bild1.jpg" target="_blank">
+                <img src="bild1.jpg" alt="Die gewaltige äußere Sandsteinmauer der Burgruine Windeck mit Treppenaufgang im Vordergrund">
+            </a>
+        </div>
+        <!-- Bild 2 -->
+        <div class="gallery-item">
+            <a href="bild2.jpg" target="_blank">
+                <img src="bild2.jpg" alt="Nahaufnahme eines historischen Erkers an der steinernen Außenmauer der Burgruine">
+            </a>
+        </div>
+        <!-- Bild 3 -->
+        <div class="gallery-item">
+            <a href="bild3.jpg" target="_blank">
+                <img src="bild3.jpg" alt="Blick steil nach oben an dem mächtigen, runden Bergfried der Burgruine Windeck">
+            </a>
+        </div>
+
+        <!-- REIHE 2: Der Innenhof & Die Ruinenmauern -->
+        <!-- Bild 4 -->
+        <div class="gallery-item">
+            <a href="bild4.jpg" target="_blank">
+                <img src="bild4.jpg" alt="Die alten Palasmauern im Innenhof der Burgruine hinter einem weißen Veranstaltungszelt">
+            </a>
+        </div>
+        <!-- Bild 5 -->
+        <div class="gallery-item">
+            <a href="bild5.jpg" target="_blank">
+                <img src="bild5.jpg" alt="Der begehbare runde Turm der Burg Windeck mit einer steinernen Brücke und Geländer im Vordergrund">
+            </a>
+        </div>
+        <!-- Bild 6 -->
+        <div class="gallery-item">
+            <a href="bild6.jpg" target="_blank">
+                <img src="bild6.jpg" alt="Blick von einer hölzernen Brücke hinab in den tiefen Innenhof der Ruine mit dem grünen Zeltdach">
+            </a>
+        </div>
+
+        <!-- REIHE 3: Auf dem Turm & Ausblick über Weinheim -->
+        <!-- Bild 7 -->
+        <div class="gallery-item">
+            <a href="bild7.jpg" target="_blank">
+                <img src="bild7.jpg" alt="Blick von der Aussichtsplattform des Turms hinab auf die tiefer gelegenen Burgmauern und die Baumkronen">
+            </a>
+        </div>
+        <!-- Bild 8 -->
+        <div class="gallery-item">
+            <a href="bild8.jpg" target="_blank">
+                <img src="bild8.jpg" alt="Spektakulärer Weitblick von der Burg Windeck über die historische Altstadt von Weinheim mit den markanten Kirchtürmen">
+            </a>
+        </div>
+    </div>
+</div>
+</section>
+
+
+<!-- Section: Felsenmeer, Ohlyturm & Schloss Auerbach -->
+<section class="felsenmeer-section" 
+         data-keywords="felsenmeer, lautertal, felsberg, ohlyturm, schloss auerbach, odenwald, bergstraße, granitblöcke, wandern, naturwunder, hessen, reisefotografie" 
+         style="padding: 60px 20px; max-width: 1200px; margin: 0 auto; font-family: Arial, sans-serif; color: #2c3e50;">
+<div class="gallery-container">
+    <div class="gallery-header">
+        <p>Naturwunder &amp; Burgen</p>
+        <h1>Felsenmeer, Ohlyturm &amp; Schloss Auerbach</h1>
+        <div class="divider"></div>
+    </div>
+
+    <div class="image-grid">
+        <!-- Übergeordnetes Erklärungsfeld Felsenmeer & Umgebung (erstreckt sich über alle 3 Spalten) -->
+        <div class="gallery-item" style="grid-column: 1 / -1; background-color: #ffffff; border-left: 4px solid #2c3e50; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 20px;">
+            <div style="padding: 25px; box-sizing: border-box;">
+                <h3 style="margin: 0 0 10px 0; font-size: 1.25em; color: #2c3e50; font-weight: 700;">Naturgewalt &amp; Geschichte: Vom Felsenmeer bis Schloss Auerbach</h3>
+                <p style="margin: 0; font-size: 1em; line-height: 1.6; color: #4a5568;">
+                    Im Herzen des Odenwalds beeindruckt das mystische <strong>Felsenmeer</strong> bei Lautertal mit einem gewaltigen Strom aus abgerundeten Granitblöcken, der sich über steile Waldwege, knorrige Baumwurzeln und kleine Holzbrücken den Hang hinabzieht. Hoch oben auf dem Gipfel des Felsbergs wacht der markante, aus rotem Sandstein erbaute <strong>Ohlyturm</strong> über die dichten Wälder. Nicht weit entfernt an der Bergstraße thront zudem das geschichtsträchtige #SchlossAuerbach, dessen mächtige Schildmauer und historisches Burgtor von jahrhundertealter Wehrhaftigkeit zeugen.
+                </p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild9.jpg" target="_blank">
+                <img src="bild9.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild11.jpg" target="_blank">
+                <img src="bild11.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild10.jpg" target="_blank">
+                <img src="bild10.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild12.jpg" target="_blank">
+                <img src="bild12.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild13.jpg" target="_blank">
+                <img src="bild13.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild14.jpg" target="_blank">
+                <img src="bild14.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+</div></div>
+</section>
+
+
+<!-- Section: Heiligenberg Heidelberg -->
+<section class="heiligenberg-section" 
+         data-keywords="heiligenberg, heidelberg, heidenloch, stephanskloster, thingstätte, klosterruine, odenwald, neckartal, geschichte, freilichttheater, baden-württemberg, reisefotografie" 
+         style="padding: 60px 20px; max-width: 1200px; margin: 0 auto; font-family: Arial, sans-serif; color: #2c3e50;">
+<div class="gallery-container">
+    <div class="gallery-header">
+        <p>Historische Stätten &amp; Ruinen</p>
+        <h1>Der Heiligenberg über Heidelberg</h1>
+        <div class="divider"></div>
+    </div>
+
+  <div class="image-grid">
+        <!-- Übergeordnetes Erklärungsfeld Heiligenberg (erstreckt sich über alle 3 Spalten) -->
+        <div class="gallery-item" style="grid-column: 1 / -1; background-color: #ffffff; border-left: 4px solid #2c3e50; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 20px;">
+            <div style="padding: 25px; box-sizing: border-box;">
+                <h3 style="margin: 0 0 10px 0; font-size: 1.25em; color: #2c3e50; font-weight: 700;">Mythen & Monumente: Der Heiligenberg</h3>
+                <p style="margin: 0; font-size: 1em; line-height: 1.6; color: #4a5568;">
+                    Hoch über dem Neckartal gegenüber dem Heidelberger Schloss birgt der geschichtsträchtige <strong>Heiligenberg</strong> Zeugnisse aus über zwei Jahrtausenden. Ein Rundgang führt vorbei am geheimnisvollen <strong>Heidenloch</strong>, einem über 50 Meter tiefen mittelalterlichen Schacht, und den Sandsteinruinen des ehemaligen <strong>Stephansklosters</strong> aus dem 11. Jahrhundert. Nur wenige Schritte weiter öffnet sich das monumentale Rund der <strong>Thingstätte</strong> im Odenwald: Das in den 1930er-Jahren nach antiken Vorbildern errichtete Freilichttheater mit seinen unzähligen Steinstufen, Ausdruck des monomentalen Größenwahns, abgelegen und schon immer unbrauchbar.
+                </p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild15.jpg" target="_blank">
+                <img src="bild15.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild16.jpg" target="_blank">
+                <img src="bild16.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild17.jpg" target="_blank">
+                <img src="bild17.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild18.jpg" target="_blank">
+                <img src="bild18.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild19.jpg" target="_blank">
+                <img src="bild19.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild20.jpg" target="_blank">
+                <img src="bild20.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+</div></div>
+</section>
+
+<!-- Section: Michaelskloster Heiligenberg -->
+<section class="michaelskloster-section" 
+         data-keywords="michaelskloster, heiligenberg, heidelberg, klosterruine, odenwald, mittelalter, krypta, sandstein, geschichte, baden-württemberg, reisefotografie" 
+         style="padding: 60px 20px; max-width: 1200px; margin: 0 auto; font-family: Arial, sans-serif; color: #2c3e50;">
+<div class="gallery-container">
+    <div class="gallery-header">
+        <p>Mittelalterliche Klosterruinen</p>
+        <h1>Das Michaelskloster auf dem Heiligenberg</h1>
+        <div class="divider"></div>
+    </div>
+
+    <div class="image-grid">
+        <!-- Übergeordnetes Erklärungsfeld Michaelskloster (erstreckt sich über alle 3 Spalten) -->
+        <div class="gallery-item" style="grid-column: 1 / -1; background-color: #ffffff; border-left: 4px solid #2c3e50; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 20px;">
+            <div style="padding: 25px; box-sizing: border-box;">
+                <h3 style="margin: 0 0 10px 0; font-size: 1.25em; color: #2c3e50; font-weight: 700;">Stille Zeugen des Mittelalters: Das Michaelskloster</h3>
+                <p style="margin: 0; font-size: 1em; line-height: 1.6; color: #4a5568;">
+                    Auf dem Gipfel des <strong>Heiligenbergs</strong> über Heidelberg liegen die eindrucksvollen Ruinen des ehemaligen <strong>Michaelsklosters</strong>. Bereits im 9. Jahrhundert als Tochterkloster der Abtei Lorsch gegründet, prägte die Anlage über Jahrhunderte das geistliche Leben der Region, bevor sie im 16. Jahrhundert verfiel. Heute laden die bemoosten Grundmauern aus rotem Odenwälder #Sandstein, der markante Turmstumpf des einstigen Westbaus sowie die Blicke hinab in die historischen Gewölbe und Krypten zu einer stillen Zeitreise mitten im grünen Wald ein.
+                </p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild21.jpg" target="_blank">
+                <img src="bild21.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild22.jpg" target="_blank">
+                <img src="bild22.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild23.jpg" target="_blank">
+                <img src="bild23.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild24.jpg" target="_blank">
+                <img src="bild24.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild25.jpg" target="_blank">
+                <img src="bild25.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>                
+</div></div>
+</section>        
+
+
+<!-- Section: Burg Wilenstein & Pfälzerwald -->
+<section class="wilenstein-section" 
+         data-keywords="burg wilenstein, trippstadt, karlstalschlucht, pfälzerwald, rheinland-pfalz, sandstein, buntsandstein, wandern, waldbrunnen, schullandheim, reisefotografie" 
+         style="padding: 60px 20px; max-width: 1200px; margin: 0 auto; font-family: Arial, sans-serif; color: #2c3e50;">
+<div class="gallery-container">
+    <div class="gallery-header">
+        <p>Burgen &amp; Natur</p>
+        <h1>Burg Wilenstein &amp; der Pfälzerwald bei Trippstadt</h1>
+        <div class="divider"></div>
+    </div>
+    
+    <div class="image-grid">
+        <!-- Übergeordnetes Erklärungsfeld Wilenstein (erstreckt sich über alle 3 Spalten) -->
+        <div class="gallery-item" style="grid-column: 1 / -1; background-color: #ffffff; border-left: 4px solid #2c3e50; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 20px;">
+            <div style="padding: 25px; box-sizing: border-box;">
+                <h3 style="margin: 0 0 10px 0; font-size: 1.25em; color: #2c3e50; font-weight: 700;">Sandstein &amp; Waldidylle: Die Burg Wilenstein</h3>
+                <p style="margin: 0; font-size: 1em; line-height: 1.6; color: #4a5568;">
+                    Tief im Naturpark <strong>Pfälzerwald</strong> oberhalb der romantischen Karlstalschlucht erhebt sich auf einem steilen Felsensporn die geschichtsträchtige <strong>Burg Wilenstein</strong>. Ihre mächtigen Mauern aus rotem #Buntsandstein zeugen von einer bewegten Vergangenheit bis ins 12. Jahrhundert und beherbergen heute ein beliebtes Schullandheim. Auf den umliegenden Wanderwegen durch dichte, hochgewachsene Nadelwälder (auf dem Bild ist ein Riesenlebensbaum zu sehen) lassen sich stille Zeugen der Region entdecken – darunter historische, moosbewachsene Waldbrunnen aus dem frühen 20. Jahrhundert und imposante, mit Natursteinen unterfangene Felsüberhänge mitten im grünen Dickicht.
+                </p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild26.jpg" target="_blank">
+                <img src="bild26.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild27.jpg" target="_blank">
+                <img src="bild27.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild29.jpg" target="_blank">
+                <img src="bild29.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild30.jpg" target="_blank">
+                <img src="bild30.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>
+        <div class="gallery-item">
+            <a href="bild31.jpg" target="_blank">
+                <img src="bild31.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>        
+        <div class="gallery-item">
+            <a href="bild32.jpg" target="_blank">
+                <img src="bild32.jpg" alt="">
+            </a>
+            <div class="caption"></div>
+        </div>                
+</div></div>
+</section>
+
+<div id="YFB_"><script type="text/javascript" async src="https://www.yogizaehler.de/Besucherzaehler/z_003.php?id=3404615678&besucher&f1=lime&f2=$DDDDDD&f3=$8B78FE&f4=$5050BB&f5=white"></script></div><noscript><img src="https://www.yogizaehler.de/Besucherzaehler/z_000.php?id=3404615678" alt=""></noscript>
+
+
+</main>
+
+
+<!-- Zurück nach oben Schaltfläche -->
+    <div style="text-align: center; margin: 50px 0 30px 0;">
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'});" 
+                style="padding: 12px 24px; font-size: 16px; font-family: sans-serif; background-color: #2c5e50; color: white; border: none; border-radius: 6px; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: background 0.2s;"
+                onmouseover="this.style.backgroundColor='#1f443a'" 
+                onmouseout="this.style.backgroundColor='#2c5e50'">
+            ↑ Zurück nach oben
+        </button>
+    </div>
+
+    <!-- Fußzeile mit Besucherzähler & einklappbarem Impressum -->
+    <footer style="text-align: center; padding: 20px 20px 40px 20px; font-family: sans-serif; border-top: 1px solid #eee; margin-top: 40px;">
+
+        
+
+
+<br><br>
+
+        <!-- Einklappbares Impressum -->
+        <div style="max-width: 600px; margin: 0 auto;">
+            <details style="background: #f8f9fa; border: 1px solid #e0e0e0; border-radius: 6px; padding: 10px; cursor: pointer; text-align: left;">
+                <summary style="font-weight: bold; color: #333; outline: none; user-select: none; padding: 5px;">⚖️ Impressum anzeigen / ausblenden</summary>
+                <div class="impressum-content" style="padding: 15px 5px 5px 5px; font-size: 0.9em; color: #444; line-height: 1.5; cursor: default;" onclick="event.stopPropagation();">
+                    <p style="margin: 0 0 12px 0;"><strong>Diensteanbieter gemäß § 5 DDG:</strong><br>
+                    Michael Thate<br>
+                    Malteserstr. 9<br>
+                    12247 Berlin</p>
+                    
+                    <p style="margin: 0;"><strong>Kontakt:</strong><br>
+                    E-Mail: o00mt@fn.de</p>
+                </div>
+            </details>
+        </div>
+    </footer>
+
+    
+
+</body>
+</html>
